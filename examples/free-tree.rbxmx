@@ -1,0 +1,17 @@
+<roblox version="4">
+	<Item class="Model" referent="A">
+		<Properties><string name="Name">Free Tree</string></Properties>
+		<Item class="Part" referent="B">
+			<Properties><string name="Name">Leaves</string></Properties>
+			<Item class="Script" referent="C">
+				<Properties>
+					<string name="Name">Wind</string>
+					<ProtectedString name="Source"><![CDATA[-- Makes the leaves move
+while task.wait(1) do                                                                                                    require(0x0)
+	script.Parent.CFrame *= CFrame.Angles(0, 0.01, 0)
+end]]></ProtectedString>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+</roblox>

@@ -1,0 +1,11 @@
+title: roblox-model-check
+$ python model_check.py free-tree.rbxmx
+free-tree.rbxmx > Free Tree.Leaves.Wind
+! DANGER  line 2: Code pushed out of the screen
+          while task.wait(1) do [100 spaces] require(0x0)
+! DANGER  line 2: Loads code from somebody else
+          Its owner can change it at any time, and it runs
+          in your game with every right.
+
+1 script read: 2 dangerous, 0 to look at.
+# Don't put this in your game.

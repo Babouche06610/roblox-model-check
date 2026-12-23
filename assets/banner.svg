@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="roblox-model-check by BOX² Studio">
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}.a{animation:a .3s both}@keyframes a{from{opacity:0}}@media(prefers-reduced-motion:reduce){.a{animation:none}}</style>
+<path fill="#0d0b16" d="M0 0H1280V360H0Z"/>
+<g transform="translate(64 62) scale(.055)"><path fill="#c9b6ff" d="M146 236L492 54L868 250V392L554 574L412 498L720 324L492 202L290 302Z"/><path fill="#7c4dff" d="M110 372L270 458V662L474 782V932L108 730Z"/><path fill="#9d7bff" d="M604 582L742 504L886 582V728L502 932V778L740 652Z"/></g><text x="128" y="96" font-size="20" fill="#9a8fc0">BOX² Studio</text>
+<text x="64" y="196" font-size="50" font-weight="700" fill="#fff">roblox-</text><text x="64" y="252" font-size="50" font-weight="700" fill="#b79bff">model-check</text>
+<text x="66" y="300" font-size="17" fill="#9a8fc0">Find backdoors in free models</text>
+<rect x="500" y="52" width="716" height="256" rx="10" fill="#17122a"/>
+<g font-size="21"><text class="a" style="animation-delay:0.3s" x="530" y="108" fill="#7a6ca8" xml:space="preserve">-- Makes the leaves move</text>
+<text class="a" style="animation-delay:0.8s" x="530" y="148" fill="#cfc7e6" xml:space="preserve">while task.wait(1) do</text>
+<text class="a" style="animation-delay:1.3s" x="530" y="188" fill="#7a6ca8" xml:space="preserve">      ... 200 spaces later ...</text>
+<text class="a" style="animation-delay:1.8s" x="530" y="228" fill="#ff6b7d" xml:space="preserve">                 require(0x0)</text>
+<text class="a" style="animation-delay:2.3s" x="530" y="268" fill="#2fd6a3" xml:space="preserve">DANGER: found it for you.</text>
+</g>
+</svg>
